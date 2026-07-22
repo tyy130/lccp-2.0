@@ -278,7 +278,7 @@ class LCCPService {
     visit(data);
     let idx = 1;
     Array.from(counts.entries())
-      .filter(([_, c]) => c >= 2)
+      .filter(([, count]) => count >= 2)
       .sort((a, b) => b[1] - a[1])
       .slice(0, 5)
       .forEach(([str]) => {
